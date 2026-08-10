@@ -17,7 +17,7 @@ From a user point of view, this side of the system is expected to provide:
 - device coordination
 - history and storage
 - notifications
-- integration with the `Qt` console
+- APIs and event streams for the Rust CLI / TUI and later clients
 
 Public subareas:
 

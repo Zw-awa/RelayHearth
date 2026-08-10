@@ -1,6 +1,6 @@
-# Qt Console
+# Qt Console (Later Direction)
 
-RelayHearth Console is planned as the main desktop / tablet application for interacting with the platform.
+The Qt console is retained as a possible later graphical client for desktop and tablet use. It is not part of the initial implementation baseline.
 
 Its user-facing role is expected to include:
 
@@ -14,7 +14,8 @@ The goal is to make day-to-day control simple and local-first rather than cloud-
 
 Current status:
 
-- the role of this component is defined
-- a public implementation is expected later
+- the initial client priority is the Rust CLI / TUI in `apps/terminal-console/`
+- Qt will be reconsidered after the edge APIs and core workflows are stable
+- no production Qt implementation is planned for the first phase
 
-At the moment, this page describes what the console is expected to become, not a released application you can download yet.
+This page only preserves a possible later graphical-client direction.

@@ -8,7 +8,7 @@ From the outside, users can think of this as the part of RelayHearth that powers
 - automation and rule execution
 - storage and history APIs
 - notifications
-- control APIs for the `Qt` console
+- control APIs and event streams for terminal and later graphical clients
 
 Current status:
 

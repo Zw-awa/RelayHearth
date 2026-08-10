@@ -2,7 +2,7 @@
 
 [English](./README.md) | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md)
 
-`RelayHearth` 是一個開源、可自建部署的智慧家居與監控平台，核心路線圍繞 `ESP32` 裝置、`MQTT`、`Qt` 控制台與本地邊緣中樞。它面向的是使用者自行擁有與維護的部署，而不是共用型公有雲服務。
+`RelayHearth` 是一個開源、可自建部署的智慧家居與監控平台，核心路線圍繞 `ESP32` 裝置、`MQTT`、本地邊緣中樞與 Rust 終端客戶端。它面向的是使用者自行擁有與維護的部署，而不是共用型公有雲服務。
 
 ## 預期核心能力
 
@@ -12,7 +12,7 @@
 - 裝置節點的 `Wi-Fi` 連線與配網
 - 節點、中樞服務與控制介面之間的本地 `MQTT` 訊息流
 - 以區域網路內控制與監控作為第一階段運行基線
-- 用於設定、監控與手動控制的 `Qt` 桌面 / 平板控制台
+- 基於 `clap` 與 `ratatui`、用於設定、監控與手動控制的 Rust CLI / TUI
 - 以 `PostgreSQL` 為基礎的歷史、事件與狀態資料儲存
 - 針對受支援裝置的 bootloader 型 OTA 升級路徑
 
@@ -34,6 +34,7 @@
 - 語音輸入與語音辨識
 - `LLM` 輔助控制、摘要與操作流程
 - 面向使用者自有部署的 `LLM + MCP` 協同控制能力
+- 可選的圖形客戶端，包括後續再評估的 `Qt` 桌面 / 平板控制台
 
 ## 當前狀態
 
@@ -48,7 +49,8 @@
 - [`hardware/README.md`](./hardware/README.md)：節點與網關的公開硬體說明
 - [`firmware/README.md`](./firmware/README.md)：`ESP32` 裝置側相關公開說明
 - [`edge/README.md`](./edge/README.md)：本地中樞 / 邊緣側概覽
-- [`apps/qt-console/README.md`](./apps/qt-console/README.md)：規劃中的桌面 / 平板控制台
+- [`apps/terminal-console/README.md`](./apps/terminal-console/README.md)：第一階段 CLI / TUI 控制端
+- [`apps/qt-console/README.md`](./apps/qt-console/README.md)：後續可選的圖形客戶端方向
 - [`robotics/README.md`](./robotics/README.md)：可選的機器人擴充方向
 - [`docs/README.md`](./docs/README.md)：公開文件入口
 

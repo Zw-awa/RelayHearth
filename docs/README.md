@@ -8,7 +8,8 @@ Current public entry points:
 - [`../hardware/README.md`](../hardware/README.md): hardware-facing notes
 - [`../firmware/README.md`](../firmware/README.md): device firmware notes
 - [`../edge/README.md`](../edge/README.md): local hub overview
-- [`../apps/qt-console/README.md`](../apps/qt-console/README.md): control console overview
+- [`../apps/terminal-console/README.md`](../apps/terminal-console/README.md): initial CLI / TUI client
+- [`../apps/qt-console/README.md`](../apps/qt-console/README.md): possible later graphical client
 - [`../robotics/README.md`](../robotics/README.md): optional robotics direction
 
 Internal planning and code-placement notes are intentionally kept outside the public README path.

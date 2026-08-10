@@ -9,7 +9,7 @@
 - [`contracts/README.md`](./contracts/README.md)
 - [`firmware/README.md`](./firmware/README.md)
 - [`edge/README.md`](./edge/README.md)
-- [`apps/qt-console/README.md`](./apps/qt-console/README.md)
+- [`apps/terminal-console/README.md`](./apps/terminal-console/README.md)
 - [`robotics/README.md`](./robotics/README.md)
 
 ## 不同问题该去哪里提
@@ -34,7 +34,7 @@
 
 - 新的节点类型
 - 协议或自动化能力增强
-- `Qt` 控制台交互改进
+- CLI / TUI 交互改进
 - 部署或可观测性增强
 - 不破坏项目边界的机器人扩展
 

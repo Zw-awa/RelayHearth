@@ -13,7 +13,8 @@ We welcome improvements in:
 - local-LAN operation and self-hosted deployment
 - later optional remote-access work
 - `PostgreSQL` schema and storage-related work
-- `Qt` UI and interaction design
+- Rust CLI / TUI behavior and interaction design
+- later optional graphical-client work
 - optional `ROS 2` bridge work
 - future voice / `LLM` / `MCP` / `RL` experimentation
 - documentation, tooling, and reproducibility
@@ -55,7 +56,7 @@ Avoid adding complexity without a clear user or system benefit.
 
 RelayHearth has a deliberate split between core and experimental work:
 
-- core: smart-home nodes, `Wi-Fi` onboarding, LAN-first operation, edge services, `MQTT`, `PostgreSQL`, monitoring, `Qt` console, self-hosted deployment, OTA boundary planning
+- core: smart-home nodes, `Wi-Fi` onboarding, LAN-first operation, edge services, `MQTT`, `PostgreSQL`, monitoring, the Rust CLI / TUI, self-hosted deployment, OTA boundary planning
 - optional extension: `ROS 2` integrations for higher-end subsystems
 - experimental: voice, `LLM`, `MCP`, and `RL` work under optional extension paths until they justify a more stable home
 
@@ -88,7 +89,7 @@ When possible, include one or more of:
 
 - local build results
 - simulator or bench test notes
-- screenshots of the `Qt` console
+- terminal recordings or screenshots of the CLI / TUI
 - broker / topic examples
 - logs showing the changed behavior
 

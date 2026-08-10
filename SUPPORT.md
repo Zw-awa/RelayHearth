@@ -9,7 +9,7 @@ If you need help with RelayHearth, start with these docs first:
 - [`contracts/README.md`](./contracts/README.md)
 - [`firmware/README.md`](./firmware/README.md)
 - [`edge/README.md`](./edge/README.md)
-- [`apps/qt-console/README.md`](./apps/qt-console/README.md)
+- [`apps/terminal-console/README.md`](./apps/terminal-console/README.md)
 - [`robotics/README.md`](./robotics/README.md)
 
 ## Where to Ask What
@@ -34,7 +34,7 @@ Open a `Feature Request` issue if you want to propose:
 
 - a new node type
 - a protocol or automation improvement
-- a `Qt` UX improvement
+- a CLI / TUI workflow improvement
 - a deployment or observability enhancement
 - a robotics extension that stays within the project boundaries
 

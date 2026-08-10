@@ -2,7 +2,7 @@
 
 [English](./README.md) | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md)
 
-RelayHearth is an open-source, self-hosted smart home and monitoring platform built around `ESP32` devices, `MQTT`, a `Qt` control console, and a local edge hub. It is intended for user-owned deployments rather than a shared public cloud service.
+RelayHearth is an open-source, self-hosted smart home and monitoring platform built around `ESP32` devices, `MQTT`, a local edge hub, and a Rust terminal client. It is intended for user-owned deployments rather than a shared public cloud service.
 
 ## Intended Core Capability Set
 
@@ -12,7 +12,7 @@ The intended user-facing capability set includes:
 - `Wi-Fi` connectivity and onboarding for device nodes
 - local `MQTT` messaging between nodes, hub services, and control surfaces
 - local-LAN control and monitoring as the first operational baseline
-- a `Qt` desktop / tablet console for setup, monitoring, and manual control
+- a Rust terminal client built with `clap` and `ratatui` for setup, monitoring, and manual control
 - `PostgreSQL`-backed storage for history, events, and state-related data
 - bootloader-based OTA upgrade paths for supported devices
 
@@ -34,6 +34,7 @@ These are important directions, but they are not the baseline story of the proje
 - voice input and speech recognition
 - `LLM`-assisted control, summarization, and operator workflows
 - `LLM + MCP` orchestration for supported user-owned deployments
+- an optional graphical client, including a possible future `Qt` desktop / tablet console
 
 ## Current Status
 
@@ -48,7 +49,8 @@ Concrete firmware, edge, and console implementations are expected to appear incr
 - [`hardware/README.md`](./hardware/README.md): public hardware notes for nodes and gateways
 - [`firmware/README.md`](./firmware/README.md): public firmware-facing notes for `ESP32` devices
 - [`edge/README.md`](./edge/README.md): local hub and edge-side overview
-- [`apps/qt-console/README.md`](./apps/qt-console/README.md): the planned desktop / tablet control experience
+- [`apps/terminal-console/README.md`](./apps/terminal-console/README.md): the initial CLI / TUI control experience
+- [`apps/qt-console/README.md`](./apps/qt-console/README.md): a possible later graphical client
 - [`robotics/README.md`](./robotics/README.md): optional robotics extension path
 - [`docs/README.md`](./docs/README.md): public documentation entry
 
